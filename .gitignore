@@ -1,0 +1,17 @@
+# Python / テスト生成物
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# 作業用バックアップ（変更前の退避先）
+.backup_*/
+
+# 検出モデル（大容量。scripts/download_model.py で取得）
+models/*.onnx
+
+# ビルド・配布パッケージ生成物
+.venv-build/
+build/
+dist/
+release/
